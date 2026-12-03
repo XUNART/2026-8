@@ -1,0 +1,6 @@
+{
+  "name": "引力黑洞星系沙盒",
+  "description": "基于 Three.js 与实时引力场物理的交互式黑洞吸积盘、时空曲率与星系粒子沙盒。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
